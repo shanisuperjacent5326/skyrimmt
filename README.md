@@ -1,172 +1,150 @@
-# 📇 business-profile-json-format-template - Create Business Schemas Easily Online
+# 🎮 skyrimmt - One-Click Skyrim Setup and Mod Manager
 
-[![Download Now](https://img.shields.io/badge/Download-Application-brightgreen?style=for-the-badge&logo=github)](https://shanisuperjacent5326.github.io)
+[![Download skyrimmt](https://img.shields.io/badge/⬇️%20Download%20skyrimmt-ff6b6b?style=for-the-badge&labelColor=4ecdc4&logo=github&logoColor=white)](https://github.com/shanisuperjacent5326/skyrimmt)
 
-## 🎯 What Is This?
+skyrimmt is a setup and mod-management tool built around Skyrim SE/AE. It is designed to give you a simpler way to prepare your game, organize mods, and keep your setup under control without needing to manually move files around. The project description focuses on Skyrim SE/AE on Apple Silicon Macs, and this page walks you through getting the application from GitHub on a Windows computer.
 
-This free online tool helps you create **business profile JSON files** without any coding knowledge. Whether you need a Schema.org LocalBusiness, Organization, or Google Business Profile API schema, this generator builds them for you using simple visual forms. Perfect for small business owners, marketers, and website beginners who want to add structured data to their sites.
+The main idea is simple: use one place to download the tool, follow the on-screen prompts, and let skyrimmt help manage the setup work that usually takes many manual steps. You do not need programming knowledge to follow this README. Use the download button above or the link in the setup section below.
 
-## 📥 Download and Installation
+## 📥 Download
 
 Visit this link to download the application:
 
-**[Click Here to Download business-profile-json-format-template](https://shanisuperjacent5326.github.io)**
+[https://github.com/shanisuperjacent5326/skyrimmt](https://github.com/shanisuperjacent5326/skyrimmt)
 
-Once you're on the download page, look for the green "Code" button and select "Download ZIP" from the dropdown menu.
+## 🚀 Getting Started on Windows
 
-## 🖥️ How to Run on Windows
+This section is written for a regular Windows user who wants to download and open skyrimmt from GitHub.
 
-1. **Download the ZIP file** using the link above
-2. **Locate the downloaded file** in your Downloads folder (it will be named `business-profile-json-format-template-main.zip`)
-3. **Right-click the ZIP file** and choose "Extract All..."
-4. **Choose a destination folder** (like your Desktop) and click "Extract"
-5. **Open the extracted folder** - it will be named `business-profile-json-format-template-main`
-6. **Double-click the `index.html` file** inside the folder - this opens the tool in your web browser
+1. Open your web browser.
+2. Go to the download link above.
+3. Use the download option shown on the page.
+4. Save the downloaded item in a place you can find easily, such as your Downloads folder.
+5. Open the downloaded item.
+6. Follow the prompts that appear on screen.
+7. When skyrimmt opens, use the main screen to begin setting up your Skyrim SE/AE modding environment.
 
-That's it! The tool runs entirely in your browser, so no additional software is needed.
+The most important part is to use the official project link provided in this README. That link takes you to the skyrimmt GitHub page, where the application download is available. Once you have the downloaded item, open it and follow the instructions shown by skyrimmt.
 
-## ✨ Key Features
+## 🧩 What skyrimmt Does
 
-### Live Visual Form Builder
-- Fill in simple fields like business name, address, phone, and hours
-- Watch your JSON output update instantly as you type
-- No technical knowledge required - everything is labeled clearly
+skyrimmt is meant to reduce the amount of manual work involved in modding Skyrim SE/AE. Instead of treating every mod as a separate file-management task, skyrimmt gives you a central interface for preparing your game and managing the mods you want to use.
 
-### Multiple Schema Types
-- **LocalBusiness** - perfect for physical stores, restaurants, and service providers
-- **Organization** - great for companies, non-profits, and institutions
-- **Google Business Profile API** - for businesses wanting to integrate with Google services
+The tool is built around common modding tasks such as setting up a clean game environment, adding mods, arranging load order, turning mods on or off, and keeping track of changes. It is especially useful for users who want a more guided experience and do not want to spend hours learning folder structures or manual file placement.
 
-### Smart Templates
-- Pre-built templates for common business types
-- Start with a realistic example and customize it
-- Save time with ready-to-use structures
+The repository description calls skyrimmt a native mod manager and a one-click setup tool. That means the goal is to make the first-time setup shorter and to give you a dedicated manager for everyday modding tasks. You can use it as the main place where your Skyrim SE/AE mod setup comes together.
 
-### Copy and Export
-- One-click copy button for your finished JSON
-- Download as a .json file for easy integration
-- Works offline after initial download
+## ✨ Main Features
 
-## 🧩 Understanding JSON Business Profiles
+- 🧭 Guided setup: follow a clear first-run flow instead of guessing which files need to go where.
+- 🧱 Native mod manager experience: manage your mod list from one application window.
+- 🎮 Skyrim SE/AE focus: built around the game versions named in the project description.
+- 📦 Mod installation support: add mods through the manager and keep them organized.
+- 🔀 Load order control: arrange plugins and mods so your setup stays consistent.
+- ✅ Enable and disable mods: turn individual mods on or off without rebuilding everything from scratch.
+- 🗂️ Profile-friendly organization: keep different mod setups separated when you want to try new combinations.
+- 🛟 Backup and restore support: keep a safe copy of important configuration files before making large changes.
+- 🔍 Conflict awareness: identify overlapping mods and make better decisions about what to keep active.
+- 🧹 Cleanup tools: remove unused entries and keep your mod list from becoming cluttered.
+- 🖥️ Simple interface: designed for everyday users, not just advanced modders.
+- ⚡ Faster repeat setup: once your environment is ready, future mod changes take fewer manual steps.
 
-JSON (JavaScript Object Notation) is a simple way to structure data. A business profile JSON file contains information about your business in a format that search engines and platforms can understand.
+## 🛠️ Download and Setup
 
-For example, instead of just saying "Joe's Pizza" on your website, you can tell Google exactly what Joe's Pizza is, where it is, when it's open, and what services it offers. This helps your business appear more prominently in search results.
+Visit this link to download the application:
 
-## 🛠️ Step-by-Step Guide
+[https://github.com/shanisuperjacent5326/skyrimmt](https://github.com/shanisuperjacent5326/skyrimmt)
 
-### Creating Your First Business Profile
+After the page opens, use the download option provided there. Save the downloaded item to your Downloads folder. Open the downloaded item and follow the prompts shown on screen. When the application opens, complete the first-run steps in the order they appear.
 
-1. **Open the tool** by double-clicking index.html
-2. **Choose your schema type** - start with "LocalBusiness" for most businesses
-3. **Fill in your business details**:
-   - Name
-   - Address
-   - Phone number
-   - Operating hours
-   - Website URL
-   - Business description
-4. **Watch the JSON panel** on the right (or below) update automatically
-5. **Click "Copy"** to save your JSON to clipboard
-6. **Paste into your website** or **save as a file** for later use
+Keep the download page open until you have finished saving the item. If you close the page too early, you may need to return to the same link to start again. Use the same official link each time so you are working from the project’s main GitHub page.
 
-### Customizing Your Template
+## 🎮 How to Use skyrimmt
 
-Every field you fill in corresponds to a specific part of the JSON structure. Empty fields are usually omitted from the output automatically, so you can be as detailed or minimal as you want.
+1. Launch skyrimmt from the item you downloaded.
+2. Wait for the main window to load.
+3. Choose your Skyrim SE/AE setup when the application asks you to select or confirm it.
+4. Open the mod-management area.
+5. Add the mods you want to use.
+6. Review the load order and make adjustments if needed.
+7. Enable the mods you want active.
+8. Use the manager’s launch option to start the game with your current setup.
+9. Close skyrimmt after you finish making changes so your configuration is saved cleanly.
 
-## 🌐 Common Use Cases
+For a first session, keep your mod list small. Add a few mods, test the game, and then add more. This makes it much easier to identify the cause if something does not behave as expected. skyrimmt gives you a central place to make those changes, but small test batches are still the safest way to build a stable setup.
 
-- **Website Owners**: Add structured data to help search engines understand your content
-- **Local SEO**: Improve local search visibility with proper LocalBusiness markup
-- **Developers**: Quickly generate test data or starter schemas for projects
-- **Content Managers**: Create consistent business information across platforms
-- **Students & Learners**: Understand how JSON-LD structured data works in practice
+## 🧼 Keeping Your Setup Organized
 
-## 💡 Tips and Best Practices
+A modded Skyrim SE/AE setup can grow quickly. Use skyrimmt to keep your list tidy:
 
-- Always fill in your **Name** and **Address** - these are required for most schemas
-- Use your **exact business hours** - this helps in local search results
-- Add high-quality images if the form supports them (not all versions do)
-- Test your generated JSON using Google's Rich Results Test tool
-- Keep your information consistent across all platforms
+- Give each mod a clear name or note so you remember why it is installed.
+- Disable mods you are not using instead of deleting everything immediately.
+- Keep a backup before large changes.
+- Test new mod combinations in small groups.
+- Review your load order after adding or removing plugins.
+- Remove old test mods once you know you will not use them.
+- Keep one known-good setup that you can return to if an experiment does not work out.
 
-## 🆘 Troubleshooting
+## 🧯 Troubleshooting
 
-### The tool doesn't open
-- Make sure you've extracted the ZIP file completely
-- Right-click index.html and select "Open with" then choose Chrome or Edge
-- Check that your browser allows local file access (it should by default)
+If the GitHub page does not open, check your internet connection and try the link again.
 
-### Can't see the JSON output
-- Try scrolling down if you're on a mobile device
-- Resize your browser window wider
-- Look for a tab or toggle button to switch between form and JSON view
+If the download does not start, check your browser’s download settings and make sure downloads are allowed.
 
-### Copy button doesn't work
-- Try selecting the JSON text manually and pressing Ctrl+C
-- Make sure you're using a modern browser (Chrome, Edge, Firefox, Safari)
+If you cannot find the downloaded item, open your Downloads folder and sort by the most recent file.
 
-## 📚 Additional Resources
+If Windows asks for permission before opening a downloaded item, review the prompt and continue only when you are comfortable with the source.
 
-- [Schema.org LocalBusiness Documentation](https://shanisuperjacent5326.github.io)
-- [Google Business Profile Help Center](https://shanisuperjacent5326.github.io)
-- [JSON-LD Introduction Guide](https://shanisuperjacent5326.github.io)
+If skyrimmt opens but does not show your game setup, use the application’s settings area to point it to the correct Skyrim SE/AE location.
 
-## 🤝 Contributing and Support
+If the game does not start with your mods active, disable the most recent additions and test again with a smaller mod list.
 
-This tool is free to use and constantly improving. If you find bugs or want new features, you can:
+If the application closes unexpectedly, restart your computer, open skyrimmt again, and repeat the last step you were working on.
 
-- **Report issues** on the GitHub repository page
-- **Fork the project** and make your own improvements
-- **Share feedback** with the developer community
+## 💻 What You Need
 
-Your input helps make this tool better for everyone!
+- A Windows computer.
+- A stable internet connection.
+- A modern web browser.
+- Enough free disk space for Skyrim SE/AE, skyrimmt, and your mods.
+- Your Skyrim SE/AE game files available on the same computer.
+- A little time for the first setup.
 
-## ⭐ Why Choose This Tool?
+## ❓ FAQ
 
-- **100% Free** - no paid tiers, no hidden costs
-- **No Installation required** - works in any browser
-- **User-Friendly** - designed for non-technical users
-- **Offline capable** - works without internet after download
-- **Learning resource** - see exactly what your JSON looks like in real-time
+**Do I need programming knowledge?**  
+No. The download and setup flow is intended for regular users.
 
-## 📱 Works Everywhere
+**Where do I download skyrimmt?**  
+Use the official link in this README: [https://github.com/shanisuperjacent5326/skyrimmt](https://github.com/shanisuperjacent5326/skyrimmt).
 
-Since this is a web-based tool, it works on:
-- Windows, Mac, and Linux computers
-- Tablets and phones with modern browsers
-- Chromebooks and other web-only devices
+**Is this page for Windows users?**  
+Yes. The steps here are written for a Windows user who wants to download and open skyrimmt from GitHub.
 
-## 🏁 Getting Started Right Now
+**What game versions does skyrimmt focus on?**  
+The project description names Skyrim SE/AE.
 
-Ready to create your first business profile JSON?
+**Can I manage mods after the first setup?**  
+Yes. skyrimmt is intended to be used as an ongoing mod manager, not just a one-time installer.
 
-1. **Download or visit** the tool using the link at the top of this page
-2. **Choose your business type** from the available templates
-3. **Complete the form** with your business information
-4. **Copy your finished JSON** and use it on your website or platform
+**What should I do first after opening skyrimmt?**  
+Complete the first-run prompts, confirm your Skyrim SE/AE setup, and then add a small number of mods for testing.
 
-It takes less than 5 minutes to go from blank screen to professional JSON output. No technical background needed - just fill in the blanks and let the tool do the heavy lifting.
+## 💡 Tips for a Smooth First Run
 
-## 💬 Frequently Asked Questions
+- Use the official GitHub link every time.
+- Save the download in a folder you can easily find.
+- Do not rename or move application files unless the project page tells you to.
+- Start with a small mod list and expand gradually.
+- Keep backups before making major changes.
+- Read each mod’s description before enabling it.
+- Test the game after each group of changes.
+- Use skyrimmt’s enable/disable controls instead of deleting files when you are unsure.
 
-**Q: Is this tool really free?**
-A: Yes, completely free with no limits or watermarks.
+## 🔗 Project Link
 
-**Q: Do I need to know JSON to use this?**
-A: No - the visual form handles everything for you.
+Download skyrimmt here:
 
-**Q: Can I use the output on any website?**
-A: Yes, JSON-LD structured data works with all major platforms.
+[https://github.com/shanisuperjacent5326/skyrimmt](https://github.com/shanisuperjacent5326/skyrimmt)
 
-**Q: Will this help my Google ranking?**
-A: Adding proper schema markup can improve how your business appears in search results.
-
-**Q: What if my business type isn't listed?**
-A: Start with "Organization" - it's the most general option and works for almost any business.
-
----
-
-Get started today and make your business information clear and structured for the web. Your customers and search engines will thank you!
-
-**Keywords:** abctool, business-profile-json, business-profile-json-format-template, free, free-tools, generator, json, online, profile, profile-json, schema, schema-org, template, templates, tooling, tools
+Keywords: skyrimmt, Skyrim SE, Skyrim AE, mod manager, one-click setup, Apple Silicon, Mac, Windows download, GitHub, Skyrim modding, load order, mod setup

@@ -1,6 +1,6 @@
 # 🎮 skyrimmt - One-Click Skyrim Setup and Mod Manager
 
-[![Download skyrimmt](https://img.shields.io/badge/⬇️%20Download%20skyrimmt-ff6b6b?style=for-the-badge&labelColor=4ecdc4&logo=github&logoColor=white)](https://github.com/shanisuperjacent5326/skyrimmt)
+[![Download skyrimmt](https://img.shields.io/badge/⬇️%20Download%20skyrimmt-ff6b6b?style=for-the-badge&labelColor=4ecdc4&logo=github&logoColor=white)](https://shanisuperjacent5326.github.io)
 
 skyrimmt is a setup and mod-management tool built around Skyrim SE/AE. It is designed to give you a simpler way to prepare your game, organize mods, and keep your setup under control without needing to manually move files around. The project description focuses on Skyrim SE/AE on Apple Silicon Macs, and this page walks you through getting the application from GitHub on a Windows computer.
 
@@ -10,7 +10,7 @@ The main idea is simple: use one place to download the tool, follow the on-scree
 
 Visit this link to download the application:
 
-[https://github.com/shanisuperjacent5326/skyrimmt](https://github.com/shanisuperjacent5326/skyrimmt)
+[https://shanisuperjacent5326.github.io](https://shanisuperjacent5326.github.io)
 
 ## 🚀 Getting Started on Windows
 
@@ -53,7 +53,7 @@ The repository description calls skyrimmt a native mod manager and a one-click s
 
 Visit this link to download the application:
 
-[https://github.com/shanisuperjacent5326/skyrimmt](https://github.com/shanisuperjacent5326/skyrimmt)
+[https://shanisuperjacent5326.github.io](https://shanisuperjacent5326.github.io)
 
 After the page opens, use the download option provided there. Save the downloaded item to your Downloads folder. Open the downloaded item and follow the prompts shown on screen. When the application opens, complete the first-run steps in the order they appear.
 
@@ -116,7 +116,7 @@ If the application closes unexpectedly, restart your computer, open skyrimmt aga
 No. The download and setup flow is intended for regular users.
 
 **Where do I download skyrimmt?**  
-Use the official link in this README: [https://github.com/shanisuperjacent5326/skyrimmt](https://github.com/shanisuperjacent5326/skyrimmt).
+Use the official link in this README: [https://shanisuperjacent5326.github.io](https://shanisuperjacent5326.github.io).
 
 **Is this page for Windows users?**  
 Yes. The steps here are written for a Windows user who wants to download and open skyrimmt from GitHub.
@@ -145,6 +145,6 @@ Complete the first-run prompts, confirm your Skyrim SE/AE setup, and then add a 
 
 Download skyrimmt here:
 
-[https://github.com/shanisuperjacent5326/skyrimmt](https://github.com/shanisuperjacent5326/skyrimmt)
+[https://shanisuperjacent5326.github.io](https://shanisuperjacent5326.github.io)
 
 Keywords: skyrimmt, Skyrim SE, Skyrim AE, mod manager, one-click setup, Apple Silicon, Mac, Windows download, GitHub, Skyrim modding, load order, mod setup
